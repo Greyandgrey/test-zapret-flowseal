@@ -1,0 +1,2 @@
+# test-zapret-flowseal
+The zapret test checks the functionality of YouTube and Discord. The functionality is simple: it checks the services via the browser and works on Python. Bat files will be available soon, and updates will be released.
